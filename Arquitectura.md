@@ -1,5 +1,5 @@
 Todos los paquetes deben estar bajo la estructura org.epis.minierp.*
-Cada capa está representada por un paquete y contiene 4 modulos (subpaquetes), excepto security, model y util:
+Cada capa está representada por un paquete y contiene los siguientes modulos (subpaquetes), excepto security, model y util:
 
 - compras
 - contabilidad
