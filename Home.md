@@ -3,3 +3,4 @@
 # ¿Qué es MiniERP?
 
 :)
+:panda_face:
