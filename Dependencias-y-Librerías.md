@@ -1,4 +1,4 @@
-# Backend (Servlets)
+## Backend (Servlets)
 
 Las dependencias se encuentran definidas en el archivo pom.xml, incluye:
 
@@ -8,7 +8,7 @@ Las dependencias se encuentran definidas en el archivo pom.xml, incluye:
 - Apache Commons Codec: Librería para encriptar las contraseñas del usuario
 - JasperReports: Generación de los reportes.
 
-# JSP (HTML, JS, CSS)
+## JSP (HTML, JS, CSS)
 
 Si se utiliza el template.tag (WEB-INF/tags/template.tag), ya incluye:
 
