@@ -7,38 +7,38 @@ Cada capa está representada por un paquete y contiene 4 modulos (subpaquetes), 
 - ventas
 - general:  Para el login y registro de usuarios
 
-# JSP (JavaServer Pages)
+## JSP (JavaServer Pages)
 
 Para crear dinamicamente páginas HTML, están dentro de la carpeta WEB-INF para impedir el acceso directo.
 Solo la página de login.jsp y error.jsp estan disponibles para acceso directo. Las demás paginas deben accederse por medio de los servlets.
 En WEB-INF/tags está el archivo template.tag, que debe ser una plantilla para la creación de todos los JSP, porque contiene la cabecera y el pie de página.
 template.tag tiene dos atributos que pueden ser modificados: 'titulo' que debe ser una etiqueta HTML tipo title dependiendo de la página y 'contenido' para agregar contenido en el body
 
-# Controller
+## Controller
 
 org.epis.minierp.controller.*
 
 Servlets que interactuan directamente con los JSP. Todos los servlets deben estar registrados en el archivo WEB-INF/web.xml
 
-# Business
+## Business
 
 org.epis.minierp.business.*
 
 Capa de la Lógica del Negocio
 
-# DAO (Data Access Object)
+## DAO (Data Access Object)
 
 org.epis.minierp.dao.*
 
 Clases encargadas de acceder a datos almacenados. Utilizan HibernateUtil (abrir una sesión en la base de datos), clases de la capa model y en algunos casos clases de la capa DTO.
 
-# Model
+## Model
 
 org.epis.minierp.model.*
 
 Refleja una entidad de la base de datos mapeada como objeto, deben estar registradas en el archivo hibernate.cfg.xml. Los atributos de las clases de esta capa deben ser los mismos que en la base de datos. Todas las clases deben tener 'implements Serializable' para poder funcionar.
 
-# Security
+## Security
 
 org.epis.minierp.security.*
 
@@ -56,7 +56,7 @@ El modulo de periféricos se encuentra dentro de la ruta /secured/perifericos/*,
 
 Existe un filtro especial aplicado a cualquier ruta: HibernateSessionRequestFilter, se encarga de abrir una sesión con la base de datos y luego de ejecutar la llamada al servlet, cierra la sesión. No restringe el acceso a ninguna ruta en especial.
 
-# Util
+## Util
 
 org.epis.minierp.util.*
 
