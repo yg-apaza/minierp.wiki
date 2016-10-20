@@ -5,7 +5,8 @@ Cada capa está representada por un paquete y contiene 4 modulos (subpaquetes), 
 - contabilidad
 - perifericos
 - ventas
-- general:  Para el login y registro de usuarios
+- configuracion
+- general
 
 ## JSP (JavaServer Pages)
 
