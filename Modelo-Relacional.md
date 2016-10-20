@@ -31,4 +31,7 @@ Ejemplo: en_p1m_usuario
 # Diccionario de datos
 
 Disponible [aquí](https://drive.google.com/drive/folders/0B5uI3Rm2HNCZV2VsYk1oSGE3WE0)
-![Modelo E-R](scripts/modelo_er.png)
+
+# Diagrama entidad-relación
+
+![Modelo E-R](https://github.com/yg-apaza/minierp/blob/master/scripts/modelo_er.png)
